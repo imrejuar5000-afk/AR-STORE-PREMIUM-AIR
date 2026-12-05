@@ -1,0 +1,6 @@
+{
+  "name": "AR store",
+  "description": "AR store - Personal APK App Store with search, category filtering, admin management, and direct downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imrejuar5000-afk.github.io/AR-STORE-PREMIUM-AIR/sitemap.xml
